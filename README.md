@@ -4,7 +4,7 @@ Computer science at Boston College. I work on robotics, software testing and cyb
 
 ## Base
 
-[Portfolio](https://github.com/clarkAMDG/Portfolio) · [AI Library](https://github.com/clarkAMDG/AI_Library) ·[Scripts](https://github.com/clarkAMDG/Scripts)  
+[Portfolio](https://github.com/clarkAMDG/Portfolio) · [AI Library](https://github.com/clarkAMDG/AI_Library) · [Scripts](https://github.com/clarkAMDG/Scripts)  
 
 ## Education
 
