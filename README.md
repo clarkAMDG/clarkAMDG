@@ -8,8 +8,8 @@ Computer science at Boston College. I work on robotics, software testing and cyb
 
 ## Education
 
-[Cybersecurity practice](https://github.com/clarkAMDG/Cybersecurity_Practice) · [CyberSlayers web application](https://github.com/villelas/CyberSlayers)
+[CyberSlayers web application](https://github.com/villelas/CyberSlayers)
 
 ## SandBox
 
-I keep early experiments private while I work on them.
+[Cybersecurity practice](https://github.com/clarkAMDG/Cybersecurity_Practice) · 
