@@ -12,4 +12,4 @@ Computer science at Boston College. I work on robotics, software testing and cyb
 
 ## Cyber Specific 
 
-[Cybersecurity practice](https://github.com/clarkAMDG/Cybersecurity_Practice) · [Phishing Host]()
+[Phishing Host]() 
