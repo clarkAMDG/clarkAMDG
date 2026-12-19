@@ -8,7 +8,7 @@ Computer science at Boston College. I work on robotics, software testing and cyb
 
 ## Education
 
-[BC_CSCI](https://github.com/clarkAMDG/BC_CSCI) · [CyberSlayers web application](https://github.com/villelas/CyberSlayers) 
+[BC_CSCI](https://github.com/clarkAMDG/BC_CSCI) · [CyberSlayers Web Application](https://github.com/villelas/CyberSlayers) 
 
 ## Cyber Specific 
 
