@@ -4,12 +4,12 @@ Computer science at Boston College. I work on robotics, software testing and cyb
 
 ## Base
 
-[Portfolio](https://github.com/clarkAMDG/Portfolio)
+[Portfolio](https://github.com/clarkAMDG/Portfolio) · [AI Library](https://github.com/clarkAMDG/AI_Library) ·[Scripts](https://github.com/clarkAMDG/Scripts)  
 
 ## Education
 
-[CyberSlayers web application](https://github.com/villelas/CyberSlayers)
+[BC_CSCI](https://github.com/clarkAMDG/BC_CSCI) · [CyberSlayers web application](https://github.com/villelas/CyberSlayers) 
 
-## SandBox
+## Cyber Specific 
 
-[Cybersecurity practice](https://github.com/clarkAMDG/Cybersecurity_Practice) · 
+[Cybersecurity practice](https://github.com/clarkAMDG/Cybersecurity_Practice) · [Phishing Host]()
